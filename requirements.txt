@@ -1,0 +1,12 @@
+# Core image and DICOM processing
+pydicom>=2.4.4
+Pillow>=10.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+
+# OCR
+pytesseract>=0.3.10
+
+# Note: You still need the Tesseract OCR binary installed on the system.
+# On Windows, e.g. https://github.com/UB-Mannheim/tesseract/wiki
+#pip install pylibjpeg[all]
